@@ -1,0 +1,8 @@
+hedge_set,unhedged_currency_vol_pct,r2_of_currency_component,residual_currency_vol_pct,notionals_pct
+First 1 principal component,3.0782,0.7458,1.5513,
+First 2 principal components,3.0782,0.9326,0.7990,
+First 3 principal components,3.0782,0.9507,0.6833,
+Forwards: EUR only,3.0782,0.7960,1.3895,EUR 30.7
+Forwards: EUR + JPY,3.0782,0.8674,1.1203,"EUR 27.8, JPY 8.8"
+Forwards: EUR + JPY + GBP,3.0782,0.9187,0.8773,"EUR 21.5, JPY 9.2, GBP 9.4"
+Forwards: all 14 currencies,3.0782,0.9912,0.2894,

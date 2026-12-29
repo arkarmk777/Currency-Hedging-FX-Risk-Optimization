@@ -1,0 +1,20 @@
+as_of_31_march,united_states,rest_of_americas,latin_america,united_kingdom,eurozone,mea_rest_of_europe,japan,asia_ex_japan,australasia,global,note
+2008,34,6,,8,14,13,11,8,2,,France 5+Germany 3+Ireland 3+Italy 3 in eurozone col (Ireland counted); Switzerland 3+other Europe 10 in mea col; Asia ex Japan = China/HK 4+Korea 2+Taiwan 2+others 4
+2009,38,7,,6,12,11,11,13,2,,France 5+Germany 4+Italy 3; other Europe 11; North Asia 10 + other Asia 3
+2010,36,7,,8,16,6,11,13,3,,Rest of Americas incl. Latin America; Eurozone = France 5+Germany 4+Italy 2+part of Others; Asia ex Japan = North Asia 10 + Others 3
+2011,33,5,4,9,12,7,11,16,3,,
+2012,33,5,4,9,11,6,12,17,3,,
+2013,36,4,4,8,11,6,10,18,3,,
+2014,34,4,4,8,14,7,10,17,2,,
+2015,34,6,3,7,12,6,10,20,2,,
+2016,34,5,3,7,12,6,11,20,2,,
+2017,34,6,3,6,12,6,12,19,2,,
+2018,32,7,3,6,13,6,13,19,1,,
+2019,32,8,3,6,12,7,12,20,,,Rest of the World 8 placed under rest_of_americas; Australasia folded into Asia ex Japan from this year
+2020,36,,2,5,10,5,14,20,,8,Restated in FY2020/21 to remove currency-hedge distortions; Global = funds/commodities/supranationals
+2021,34,,3,5,9,5,8,26,,10,
+2022,37,,4,4,8,5,7,25,,10,
+2023,38,,4,4,9,5,6,23,,11,
+2024,39,,4,5,10,5,4,22,,11,
+2025,49,,,,20,,,24,,7,"Only Americas / EMEA / Asia Pacific / Global published from FY2024/25; Americas in united_states column, EMEA in eurozone column, APAC in asia_ex_japan column"
+2026,53,,,,19,,,22,,6,Same three-region basis as 2025

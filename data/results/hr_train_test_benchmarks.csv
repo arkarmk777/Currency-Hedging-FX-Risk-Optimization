@@ -1,0 +1,9 @@
+,value
+static50_test_cagr_pct,5.3492
+static50_test_sharpe,0.4629
+unhedged_test_cagr_pct,4.8560
+unhedged_test_sharpe,0.3596
+spearman_rho_train_vs_test_sharpe_13_settings,-0.5549
+spearman_p,0.0490
+train_months,120.0000
+test_months,105.0000

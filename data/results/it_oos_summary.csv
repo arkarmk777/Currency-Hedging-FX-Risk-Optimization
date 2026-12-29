@@ -1,0 +1,5 @@
+model,currencies,mean_rmse_ratio,beats_rw,dm_t_above_2,dm_t_below_minus2,mean_mase
+carry (premium),14,1.0153,1,0,5,0.8102
+carry + trend,14,1.0189,1,0,4,0.8146
+historical mean,14,1.0028,2,0,3,0.7979
+trend distance,14,1.0059,4,0,2,0.8020

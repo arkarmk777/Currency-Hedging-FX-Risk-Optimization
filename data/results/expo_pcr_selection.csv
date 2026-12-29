@@ -1,0 +1,17 @@
+model,k,train_r2,valid_rmse_pct,test_rmse_pct,chosen
+PCR k=1,1.0000,0.7017,0.7827,,False
+PCR k=2,2.0000,0.7420,0.8153,,False
+PCR k=3,3.0000,0.7580,0.7367,,False
+PCR k=4,4.0000,0.7616,0.7172,,False
+PCR k=5,5.0000,0.7639,0.7119,,False
+PCR k=6,6.0000,0.7639,0.7118,0.7156,True
+PCR k=7,7.0000,0.7659,0.7219,,False
+PCR k=8,8.0000,0.7661,0.7244,,False
+PCR k=9,9.0000,0.7667,0.7282,,False
+PCR k=10,10.0000,0.7678,0.7245,,False
+PCR k=11,11.0000,0.7703,0.7261,,False
+PCR k=12,12.0000,0.7705,0.7269,,False
+PCR k=13,13.0000,0.7706,0.7257,,False
+PCR k=14,14.0000,0.7764,0.7499,,False
+"OLS, all 14 currencies",,0.7602,,0.7222,False
+Naive: TRAIN+VALID mean,,,,1.1113,False

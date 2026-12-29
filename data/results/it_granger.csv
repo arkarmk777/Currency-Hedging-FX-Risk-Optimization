@@ -1,0 +1,11 @@
+system,direction,lags_aic,n,F,p
+"aggregate: dollar factor, carry, trend",carry_agg -> dollar,6,212,2.6606,0.0149
+"aggregate: dollar factor, carry, trend",trend_agg -> dollar,6,212,1.8088,0.0951
+"aggregate: dollar factor, carry, trend",dollar -> carry_agg,6,212,2.9385,0.0078
+"aggregate: dollar factor, carry, trend",dollar -> trend_agg,6,212,3144.4143,0.0000
+"EUR: appreciation, carry, trend",carry_EUR -> ds_EUR,5,213,1.1680,0.3235
+"EUR: appreciation, carry, trend",trend_EUR -> ds_EUR,5,213,1.6643,0.1412
+"JPY: appreciation, carry, trend",carry_JPY -> ds_JPY,6,212,0.6852,0.6617
+"JPY: appreciation, carry, trend",trend_JPY -> ds_JPY,6,212,1.1315,0.3424
+"GBP: appreciation, carry, trend",carry_GBP -> ds_GBP,6,212,0.5667,0.7570
+"GBP: appreciation, carry, trend",trend_GBP -> ds_GBP,6,212,1.9743,0.0674

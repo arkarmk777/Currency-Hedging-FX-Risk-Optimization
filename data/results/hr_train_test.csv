@@ -1,0 +1,5 @@
+rule,chosen_on_train,train_sharpe_chosen,test_cagr_chosen_pct,test_sharpe_chosen,test_excess_chosen_pp_pa,test_excess_chosen_nw_t,test_excess_chosen_p,base_setting,test_sharpe_base,test_excess_base_pp_pa,test_excess_base_nw_t,best_in_test_hindsight,test_sharpe_hindsight
+Carry,carry band 1.0%,0.4504,5.9954,0.5678,0.5843,2.4679,0.0136,carry band 0.5% (base),0.5740,0.5993,2.2684,carry band 0.25%,0.5750
+Trend (12m MA),trend 6m MA,0.5329,5.4424,0.4845,0.0733,0.1973,0.8436,trend 12m MA (base),0.4828,0.0541,0.1450,trend 12m return sign,0.5193
+Minimum-variance,minvar 60m,0.4929,5.7976,0.5698,0.3579,0.8657,0.3867,minvar 36m (base),0.5686,0.3485,0.8455,minvar 24m,0.5739
+Carry + trend blend,blend 30 carry / 70 trend,0.4697,5.5997,0.5123,0.2175,0.7114,0.4768,blend 50/50 (base),0.5311,0.3265,1.1932,blend 70 carry / 30 trend,0.5490

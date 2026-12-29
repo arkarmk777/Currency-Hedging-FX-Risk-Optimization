@@ -1,0 +1,8 @@
+regression,n_weeks,beta,hac_se,corr,r2,h_star,h_star_lo90,h_star_hi90,t_h_equals_1,p_h_equals_1,t_h_equals_0,p_h_equals_0,ann_vol_local_pct,ann_vol_x_pct
+"Local on currency component, 2008-2026",979,1.12672,0.18302,0.39504,0.15606,2.12672,1.82565,2.42779,6.15631,0.00000,11.62024,0.00000,8.77943,3.07819
+"Local on currency component, 2008-2015",417,1.16867,0.26946,0.37918,0.14377,2.16867,1.72541,2.61193,4.33710,0.00002,8.04824,0.00000,10.83779,3.51632
+"Local on currency component, 2016-2026",562,1.07313,0.23473,0.42312,0.17903,2.07313,1.68700,2.45926,4.57180,0.00001,8.83203,0.00000,6.87265,2.70978
+Local on foreign-currency basket (per 1% appreciation),979,0.60564,0.09743,0.39769,0.15815,,,,,,,,8.77943,5.76495
+"Local on FRB broad dollar, sign flipped (to Feb 2025)",891,0.99046,0.11446,0.62412,0.38953,,,,,,,,9.05469,5.70563
+Total on foreign-currency basket (per 1% appreciation),979,1.13913,0.09708,0.63236,0.39988,,,,,,,,10.38500,5.76495
+"Total on FRB broad dollar, sign flipped (to Feb 2025)",891,1.47195,0.10065,0.78505,0.61630,,,,,,,,10.69794,5.70563

@@ -1,0 +1,15 @@
+,forward_source,median_1M_fwd_bid_ask_bp,avg_exposure_pct,avg_annual_carry_pct_of_exposure,hedge_pnl_100_total_pp,cost_100_total_pp,cost_100_pct_per_year
+EUR,1M outright,2.779,14.329,1.030,6.125,-0.948,-0.051
+JPY,1M outright,2.961,9.202,1.865,5.261,-0.684,-0.036
+GBP,1M outright,3.188,6.383,0.168,2.807,-0.515,-0.027
+HKD,1M outright,1.280,4.665,0.514,0.488,-0.145,-0.008
+TWD,"1M outright (Datastream label '1WEEK', quotes at the 1M point; unscaled)",11.639,3.090,1.344,0.868,-0.755,-0.040
+INR,1M outright,4.252,3.086,-4.843,0.086,-0.362,-0.019
+KRW,1M outright,28.108,3.081,-0.091,0.790,-1.747,-0.093
+BRL,no forward on WRDS; CIP proxy using next-month Selic availability and US 4-week bills lagged one day,15.000,2.460,-8.305,-1.246,-0.829,-0.044
+CHF,1M outright,4.892,2.164,1.933,-0.791,-0.297,-0.016
+CNY,1M outright onshore CNY,3.793,1.498,-0.319,0.040,-0.167,-0.009
+SGD,1M outright,6.232,1.029,0.496,-0.010,-0.150,-0.008
+SEK,1M outright,7.061,0.927,0.733,0.287,-0.231,-0.012
+AUD,1M outright,4.759,0.834,-1.301,-0.356,-0.105,-0.006
+MXN,1M outright,8.005,0.615,-4.830,-0.264,-0.141,-0.008

@@ -1,0 +1,248 @@
+as_of_31_march,bucket,bucket_name,pct_of_portfolio,published_or_estimated
+2008,US,United States,34,P
+2008,UK,United Kingdom,8,P
+2008,EZ,Eurozone,14,P
+2008,OTHEU,"Other Europe, Middle East and Africa",13,P
+2008,JP,Japan,11,P
+2008,AUS,Australia and New Zealand,2,P
+2008,CNHK,China and Hong Kong,4,P
+2008,KR,South Korea,2,P
+2008,TW,Taiwan,2,P
+2008,OTHASIA,"India, ASEAN and other Asia",4,P
+2008,LATAM,Latin America,2.67,E
+2008,OTHAM,"Other Americas (Canada, fund domiciles)",3.33,E
+2008,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2009,US,United States,38,P
+2009,UK,United Kingdom,6,P
+2009,EZ,Eurozone,12,P
+2009,OTHEU,"Other Europe, Middle East and Africa",11,P
+2009,JP,Japan,11,P
+2009,AUS,Australia and New Zealand,2,P
+2009,CNHK,China and Hong Kong,5.0,E
+2009,KR,South Korea,2.5,E
+2009,TW,Taiwan,2.5,E
+2009,OTHASIA,"India, ASEAN and other Asia",3,P
+2009,LATAM,Latin America,3.11,E
+2009,OTHAM,"Other Americas (Canada, fund domiciles)",3.89,E
+2009,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2010,US,United States,36,P
+2010,UK,United Kingdom,8,P
+2010,EZ,Eurozone,11,P
+2010,OTHEU,"Other Europe, Middle East and Africa",11,P
+2010,JP,Japan,11,P
+2010,AUS,Australia and New Zealand,3,P
+2010,CNHK,China and Hong Kong,5.0,E
+2010,KR,South Korea,2.5,E
+2010,TW,Taiwan,2.5,E
+2010,OTHASIA,"India, ASEAN and other Asia",3,P
+2010,LATAM,Latin America,3.11,E
+2010,OTHAM,"Other Americas (Canada, fund domiciles)",3.89,E
+2010,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2011,US,United States,33,P
+2011,UK,United Kingdom,9,P
+2011,EZ,Eurozone,12,P
+2011,OTHEU,"Other Europe, Middle East and Africa",7,P
+2011,JP,Japan,11,P
+2011,AUS,Australia and New Zealand,3,P
+2011,CNHK,China and Hong Kong,6.0,E
+2011,KR,South Korea,3.0,E
+2011,TW,Taiwan,3.0,E
+2011,OTHASIA,"India, ASEAN and other Asia",4,P
+2011,LATAM,Latin America,4,P
+2011,OTHAM,"Other Americas (Canada, fund domiciles)",5,P
+2011,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2012,US,United States,33,P
+2012,UK,United Kingdom,9,P
+2012,EZ,Eurozone,11,P
+2012,OTHEU,"Other Europe, Middle East and Africa",6,P
+2012,JP,Japan,12,P
+2012,AUS,Australia and New Zealand,3,P
+2012,CNHK,China and Hong Kong,6.5,E
+2012,KR,South Korea,3.25,E
+2012,TW,Taiwan,3.25,E
+2012,OTHASIA,"India, ASEAN and other Asia",4,P
+2012,LATAM,Latin America,4,P
+2012,OTHAM,"Other Americas (Canada, fund domiciles)",5,P
+2012,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2013,US,United States,36,P
+2013,UK,United Kingdom,8,P
+2013,EZ,Eurozone,11,P
+2013,OTHEU,"Other Europe, Middle East and Africa",6,P
+2013,JP,Japan,10,P
+2013,AUS,Australia and New Zealand,3,P
+2013,CNHK,China and Hong Kong,6.5,E
+2013,KR,South Korea,3.25,E
+2013,TW,Taiwan,3.25,E
+2013,OTHASIA,"India, ASEAN and other Asia",5,P
+2013,LATAM,Latin America,4,P
+2013,OTHAM,"Other Americas (Canada, fund domiciles)",4,P
+2013,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2014,US,United States,34,P
+2014,UK,United Kingdom,8,P
+2014,EZ,Eurozone,14,P
+2014,OTHEU,"Other Europe, Middle East and Africa",7,P
+2014,JP,Japan,10,P
+2014,AUS,Australia and New Zealand,2,P
+2014,CNHK,China and Hong Kong,7.0,E
+2014,KR,South Korea,3.5,E
+2014,TW,Taiwan,3.5,E
+2014,OTHASIA,"India, ASEAN and other Asia",3,P
+2014,LATAM,Latin America,4,P
+2014,OTHAM,"Other Americas (Canada, fund domiciles)",4,P
+2014,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2015,US,United States,34,P
+2015,UK,United Kingdom,7,P
+2015,EZ,Eurozone,12,P
+2015,OTHEU,"Other Europe, Middle East and Africa",6,P
+2015,JP,Japan,10,P
+2015,AUS,Australia and New Zealand,2,P
+2015,CNHK,China and Hong Kong,7.5,E
+2015,KR,South Korea,3.75,E
+2015,TW,Taiwan,3.75,E
+2015,OTHASIA,"India, ASEAN and other Asia",5,P
+2015,LATAM,Latin America,3,P
+2015,OTHAM,"Other Americas (Canada, fund domiciles)",6,P
+2015,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2016,US,United States,34,P
+2016,UK,United Kingdom,7,P
+2016,EZ,Eurozone,12,P
+2016,OTHEU,"Other Europe, Middle East and Africa",6,P
+2016,JP,Japan,11,P
+2016,AUS,Australia and New Zealand,2,P
+2016,CNHK,China and Hong Kong,7.5,E
+2016,KR,South Korea,3.75,E
+2016,TW,Taiwan,3.75,E
+2016,OTHASIA,"India, ASEAN and other Asia",5.0,E
+2016,LATAM,Latin America,3,P
+2016,OTHAM,"Other Americas (Canada, fund domiciles)",5,P
+2016,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2017,US,United States,34,P
+2017,UK,United Kingdom,6,P
+2017,EZ,Eurozone,12,P
+2017,OTHEU,"Other Europe, Middle East and Africa",6,P
+2017,JP,Japan,12,P
+2017,AUS,Australia and New Zealand,2,P
+2017,CNHK,China and Hong Kong,7.12,E
+2017,KR,South Korea,3.56,E
+2017,TW,Taiwan,3.56,E
+2017,OTHASIA,"India, ASEAN and other Asia",4.75,E
+2017,LATAM,Latin America,3,P
+2017,OTHAM,"Other Americas (Canada, fund domiciles)",6,P
+2017,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2018,US,United States,32,P
+2018,UK,United Kingdom,6,P
+2018,EZ,Eurozone,13,P
+2018,OTHEU,"Other Europe, Middle East and Africa",6,P
+2018,JP,Japan,13,P
+2018,AUS,Australia and New Zealand,1,P
+2018,CNHK,China and Hong Kong,7.12,E
+2018,KR,South Korea,3.56,E
+2018,TW,Taiwan,3.56,E
+2018,OTHASIA,"India, ASEAN and other Asia",4.75,E
+2018,LATAM,Latin America,3,P
+2018,OTHAM,"Other Americas (Canada, fund domiciles)",7,P
+2018,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2019,US,United States,32,P
+2019,UK,United Kingdom,6,P
+2019,EZ,Eurozone,12,P
+2019,OTHEU,"Other Europe, Middle East and Africa",7,P
+2019,JP,Japan,12,P
+2019,AUS,Australia and New Zealand,1.0,E
+2019,CNHK,China and Hong Kong,7.5,E
+2019,KR,South Korea,3.75,E
+2019,TW,Taiwan,3.75,E
+2019,OTHASIA,"India, ASEAN and other Asia",5.0,E
+2019,LATAM,Latin America,3,P
+2019,OTHAM,"Other Americas (Canada, fund domiciles)",7.0,E
+2019,GLOBAL,"Global (funds, commodities, supranationals)",0.0,P
+2020,US,United States,36,P
+2020,UK,United Kingdom,5,P
+2020,EZ,Eurozone,10,P
+2020,OTHEU,"Other Europe, Middle East and Africa",5,P
+2020,JP,Japan,14,P
+2020,AUS,Australia and New Zealand,0.95,E
+2020,CNHK,China and Hong Kong,7.14,E
+2020,KR,South Korea,3.57,E
+2020,TW,Taiwan,3.57,E
+2020,OTHASIA,"India, ASEAN and other Asia",4.76,E
+2020,LATAM,Latin America,2,P
+2020,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,P
+2020,GLOBAL,"Global (funds, commodities, supranationals)",8,P
+2021,US,United States,34,P
+2021,UK,United Kingdom,5,P
+2021,EZ,Eurozone,9,P
+2021,OTHEU,"Other Europe, Middle East and Africa",5,P
+2021,JP,Japan,8,P
+2021,AUS,Australia and New Zealand,1.24,E
+2021,CNHK,China and Hong Kong,9.29,E
+2021,KR,South Korea,4.64,E
+2021,TW,Taiwan,4.64,E
+2021,OTHASIA,"India, ASEAN and other Asia",6.19,E
+2021,LATAM,Latin America,3,P
+2021,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,P
+2021,GLOBAL,"Global (funds, commodities, supranationals)",10,P
+2022,US,United States,37,P
+2022,UK,United Kingdom,4,P
+2022,EZ,Eurozone,8,P
+2022,OTHEU,"Other Europe, Middle East and Africa",5,P
+2022,JP,Japan,7,P
+2022,AUS,Australia and New Zealand,1.19,E
+2022,CNHK,China and Hong Kong,8.93,E
+2022,KR,South Korea,4.46,E
+2022,TW,Taiwan,4.46,E
+2022,OTHASIA,"India, ASEAN and other Asia",5.95,E
+2022,LATAM,Latin America,4,P
+2022,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,P
+2022,GLOBAL,"Global (funds, commodities, supranationals)",10,P
+2023,US,United States,38,P
+2023,UK,United Kingdom,4,P
+2023,EZ,Eurozone,9,P
+2023,OTHEU,"Other Europe, Middle East and Africa",5,P
+2023,JP,Japan,6,P
+2023,AUS,Australia and New Zealand,1.1,E
+2023,CNHK,China and Hong Kong,8.21,E
+2023,KR,South Korea,4.11,E
+2023,TW,Taiwan,4.11,E
+2023,OTHASIA,"India, ASEAN and other Asia",5.48,E
+2023,LATAM,Latin America,4,P
+2023,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,P
+2023,GLOBAL,"Global (funds, commodities, supranationals)",11,P
+2024,US,United States,39,P
+2024,UK,United Kingdom,5,P
+2024,EZ,Eurozone,10,P
+2024,OTHEU,"Other Europe, Middle East and Africa",5,P
+2024,JP,Japan,4,P
+2024,AUS,Australia and New Zealand,1.05,E
+2024,CNHK,China and Hong Kong,7.86,E
+2024,KR,South Korea,3.93,E
+2024,TW,Taiwan,3.93,E
+2024,OTHASIA,"India, ASEAN and other Asia",5.24,E
+2024,LATAM,Latin America,4,P
+2024,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,P
+2024,GLOBAL,"Global (funds, commodities, supranationals)",11,P
+2025,US,United States,44.44,E
+2025,UK,United Kingdom,5.0,E
+2025,EZ,Eurozone,10.0,E
+2025,OTHEU,"Other Europe, Middle East and Africa",5.0,E
+2025,JP,Japan,3.69,E
+2025,AUS,Australia and New Zealand,0.97,E
+2025,CNHK,China and Hong Kong,7.25,E
+2025,KR,South Korea,3.63,E
+2025,TW,Taiwan,3.63,E
+2025,OTHASIA,"India, ASEAN and other Asia",4.84,E
+2025,LATAM,Latin America,4.56,E
+2025,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,E
+2025,GLOBAL,"Global (funds, commodities, supranationals)",7,P
+2026,US,United States,48.07,E
+2026,UK,United Kingdom,4.75,E
+2026,EZ,Eurozone,9.5,E
+2026,OTHEU,"Other Europe, Middle East and Africa",4.75,E
+2026,JP,Japan,3.38,E
+2026,AUS,Australia and New Zealand,0.89,E
+2026,CNHK,China and Hong Kong,6.65,E
+2026,KR,South Korea,3.32,E
+2026,TW,Taiwan,3.32,E
+2026,OTHASIA,"India, ASEAN and other Asia",4.43,E
+2026,LATAM,Latin America,4.93,E
+2026,OTHAM,"Other Americas (Canada, fund domiciles)",0.0,E
+2026,GLOBAL,"Global (funds, commodities, supranationals)",6,P

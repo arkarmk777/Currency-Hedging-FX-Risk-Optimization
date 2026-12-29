@@ -1,0 +1,210 @@
+as_of_31_march,bucket,bucket_name,dm_or_em,share_of_total_equities_pct,gic_equity_pct_of_portfolio,replica_equity_pct_of_portfolio,geography_published_or_estimated
+2008,US,United States,DM,32.01,14.1,17.83,P
+2008,UK,United Kingdom,DM,7.53,3.32,4.2,P
+2008,EZ,Eurozone,DM,13.18,5.8,7.34,P
+2008,OTHEU,"Other Europe, Middle East and Africa",DM,12.24,5.39,6.82,P
+2008,JP,Japan,DM,10.36,4.56,5.77,P
+2008,AUS,Australia and New Zealand,DM,1.88,0.83,1.05,P
+2008,CNHK,China and Hong Kong,EM,6.22,2.73,3.46,P
+2008,KR,South Korea,EM,3.11,1.36,1.73,P
+2008,TW,Taiwan,EM,3.11,1.36,1.73,P
+2008,OTHASIA,"India, ASEAN and other Asia",EM,6.22,2.73,3.46,P
+2008,LATAM,Latin America,EM,4.15,1.82,2.31,E
+2009,US,United States,DM,35.0,13.3,17.95,P
+2009,UK,United Kingdom,DM,5.53,2.1,2.83,P
+2009,EZ,Eurozone,DM,11.05,4.2,5.67,P
+2009,OTHEU,"Other Europe, Middle East and Africa",DM,10.13,3.85,5.2,P
+2009,JP,Japan,DM,10.13,3.85,5.2,P
+2009,AUS,Australia and New Zealand,DM,1.84,0.7,0.94,P
+2009,CNHK,China and Hong Kong,EM,8.17,3.1,4.19,E
+2009,KR,South Korea,EM,4.08,1.55,2.09,E
+2009,TW,Taiwan,EM,4.08,1.55,2.09,E
+2009,OTHASIA,"India, ASEAN and other Asia",EM,4.9,1.86,2.51,P
+2009,LATAM,Latin America,EM,5.08,1.93,2.61,E
+2010,US,United States,DM,36.19,18.45,23.67,P
+2010,UK,United Kingdom,DM,8.04,4.1,5.26,P
+2010,EZ,Eurozone,DM,11.06,5.64,7.23,P
+2010,OTHEU,"Other Europe, Middle East and Africa",DM,11.06,5.64,7.23,P
+2010,JP,Japan,DM,11.06,5.64,7.23,P
+2010,AUS,Australia and New Zealand,DM,3.02,1.54,1.97,P
+2010,CNHK,China and Hong Kong,EM,6.07,3.1,3.97,E
+2010,KR,South Korea,EM,3.04,1.55,1.99,E
+2010,TW,Taiwan,EM,3.04,1.55,1.99,E
+2010,OTHASIA,"India, ASEAN and other Asia",EM,3.64,1.86,2.38,P
+2010,LATAM,Latin America,EM,3.78,1.93,2.47,E
+2011,US,United States,DM,30.53,14.96,19.45,P
+2011,UK,United Kingdom,DM,8.33,4.08,5.3,P
+2011,EZ,Eurozone,DM,11.1,5.44,7.07,P
+2011,OTHEU,"Other Europe, Middle East and Africa",DM,6.48,3.17,4.13,P
+2011,JP,Japan,DM,10.18,4.99,6.48,P
+2011,AUS,Australia and New Zealand,DM,2.78,1.36,1.77,P
+2011,CNHK,China and Hong Kong,EM,9.18,4.5,5.85,E
+2011,KR,South Korea,EM,4.59,2.25,2.92,E
+2011,TW,Taiwan,EM,4.59,2.25,2.92,E
+2011,OTHASIA,"India, ASEAN and other Asia",EM,6.12,3.0,3.9,P
+2011,LATAM,Latin America,EM,6.12,3.0,3.9,P
+2012,US,United States,DM,29.75,13.38,17.61,P
+2012,UK,United Kingdom,DM,8.11,3.65,4.8,P
+2012,EZ,Eurozone,DM,9.92,4.46,5.87,P
+2012,OTHEU,"Other Europe, Middle East and Africa",DM,5.41,2.43,3.2,P
+2012,JP,Japan,DM,10.82,4.86,6.41,P
+2012,AUS,Australia and New Zealand,DM,2.7,1.22,1.6,P
+2012,CNHK,China and Hong Kong,EM,10.3,4.64,6.1,E
+2012,KR,South Korea,EM,5.15,2.32,3.05,E
+2012,TW,Taiwan,EM,5.15,2.32,3.05,E
+2012,OTHASIA,"India, ASEAN and other Asia",EM,6.34,2.86,3.75,P
+2012,LATAM,Latin America,EM,6.34,2.86,3.75,P
+2013,US,United States,DM,33.07,17.51,20.14,P
+2013,UK,United Kingdom,DM,7.35,3.89,4.48,P
+2013,EZ,Eurozone,DM,10.11,5.35,6.15,P
+2013,OTHEU,"Other Europe, Middle East and Africa",DM,5.51,2.92,3.36,P
+2013,JP,Japan,DM,9.19,4.86,5.59,P
+2013,AUS,Australia and New Zealand,DM,2.76,1.46,1.68,P
+2013,CNHK,China and Hong Kong,EM,9.46,5.02,5.76,E
+2013,KR,South Korea,EM,4.73,2.51,2.88,E
+2013,TW,Taiwan,EM,4.73,2.51,2.88,E
+2013,OTHASIA,"India, ASEAN and other Asia",EM,7.28,3.86,4.43,P
+2013,LATAM,Latin America,EM,5.82,3.09,3.55,P
+2014,US,United States,DM,27.4,13.15,15.1,P
+2014,UK,United Kingdom,DM,6.45,3.09,3.55,P
+2014,EZ,Eurozone,DM,11.28,5.41,6.22,P
+2014,OTHEU,"Other Europe, Middle East and Africa",DM,5.64,2.71,3.11,P
+2014,JP,Japan,DM,8.06,3.87,4.44,P
+2014,AUS,Australia and New Zealand,DM,1.61,0.77,0.89,P
+2014,CNHK,China and Hong Kong,EM,13.19,6.33,7.27,E
+2014,KR,South Korea,EM,6.59,3.17,3.63,E
+2014,TW,Taiwan,EM,6.59,3.17,3.63,E
+2014,OTHASIA,"India, ASEAN and other Asia",EM,5.65,2.71,3.11,P
+2014,LATAM,Latin America,EM,7.54,3.62,4.15,P
+2015,US,United States,DM,29.53,13.89,15.95,P
+2015,UK,United Kingdom,DM,6.08,2.86,3.28,P
+2015,EZ,Eurozone,DM,10.42,4.9,5.63,P
+2015,OTHEU,"Other Europe, Middle East and Africa",DM,5.21,2.45,2.81,P
+2015,JP,Japan,DM,8.69,4.08,4.69,P
+2015,AUS,Australia and New Zealand,DM,1.74,0.82,0.94,P
+2015,CNHK,China and Hong Kong,EM,12.5,5.87,6.75,E
+2015,KR,South Korea,EM,6.25,2.93,3.38,E
+2015,TW,Taiwan,EM,6.25,2.93,3.38,E
+2015,OTHASIA,"India, ASEAN and other Asia",EM,8.33,3.91,4.5,P
+2015,LATAM,Latin America,EM,5.0,2.35,2.7,P
+2016,US,United States,DM,27.31,12.28,14.12,P
+2016,UK,United Kingdom,DM,5.62,2.53,2.91,P
+2016,EZ,Eurozone,DM,9.64,4.33,4.98,P
+2016,OTHEU,"Other Europe, Middle East and Africa",DM,4.82,2.17,2.49,P
+2016,JP,Japan,DM,8.84,3.97,4.57,P
+2016,AUS,Australia and New Zealand,DM,1.61,0.72,0.83,P
+2016,CNHK,China and Hong Kong,EM,13.75,6.2,7.11,E
+2016,KR,South Korea,EM,6.87,3.1,3.55,E
+2016,TW,Taiwan,EM,6.87,3.1,3.55,E
+2016,OTHASIA,"India, ASEAN and other Asia",EM,9.17,4.13,4.74,E
+2016,LATAM,Latin America,EM,5.5,2.48,2.84,P
+2017,US,United States,DM,28.99,12.75,14.64,P
+2017,UK,United Kingdom,DM,5.12,2.25,2.58,P
+2017,EZ,Eurozone,DM,10.23,4.5,5.17,P
+2017,OTHEU,"Other Europe, Middle East and Africa",DM,5.12,2.25,2.58,P
+2017,JP,Japan,DM,10.23,4.5,5.17,P
+2017,AUS,Australia and New Zealand,DM,1.71,0.75,0.86,P
+2017,CNHK,China and Hong Kong,EM,12.51,5.51,6.32,E
+2017,KR,South Korea,EM,6.25,2.75,3.16,E
+2017,TW,Taiwan,EM,6.25,2.75,3.16,E
+2017,OTHASIA,"India, ASEAN and other Asia",EM,8.34,3.67,4.21,E
+2017,LATAM,Latin America,EM,5.27,2.32,2.66,P
+2018,US,United States,DM,25.93,10.37,12.21,P
+2018,UK,United Kingdom,DM,4.86,1.94,2.29,P
+2018,EZ,Eurozone,DM,10.53,4.21,4.96,P
+2018,OTHEU,"Other Europe, Middle East and Africa",DM,4.86,1.94,2.29,P
+2018,JP,Japan,DM,10.53,4.21,4.96,P
+2018,AUS,Australia and New Zealand,DM,0.81,0.32,0.38,P
+2018,CNHK,China and Hong Kong,EM,13.75,5.51,6.48,E
+2018,KR,South Korea,EM,6.88,2.75,3.24,E
+2018,TW,Taiwan,EM,6.88,2.75,3.24,E
+2018,OTHASIA,"India, ASEAN and other Asia",EM,9.17,3.67,4.32,E
+2018,LATAM,Latin America,EM,5.79,2.32,2.73,P
+2019,US,United States,DM,23.48,8.69,10.33,P
+2019,UK,United Kingdom,DM,4.4,1.63,1.94,P
+2019,EZ,Eurozone,DM,8.81,3.26,3.87,P
+2019,OTHEU,"Other Europe, Middle East and Africa",DM,5.14,1.9,2.26,P
+2019,JP,Japan,DM,8.81,3.26,3.87,P
+2019,AUS,Australia and New Zealand,DM,0.73,0.27,0.32,E
+2019,CNHK,China and Hong Kong,EM,15.86,5.87,6.98,E
+2019,KR,South Korea,EM,7.93,2.93,3.49,E
+2019,TW,Taiwan,EM,7.93,2.93,3.49,E
+2019,OTHASIA,"India, ASEAN and other Asia",EM,10.57,3.91,4.65,E
+2019,LATAM,Latin America,EM,6.34,2.35,2.79,P
+2020,US,United States,DM,25.37,7.61,9.18,P
+2020,UK,United Kingdom,DM,3.52,1.06,1.28,P
+2020,EZ,Eurozone,DM,7.05,2.11,2.55,P
+2020,OTHEU,"Other Europe, Middle East and Africa",DM,3.52,1.06,1.28,P
+2020,JP,Japan,DM,9.87,2.96,3.57,P
+2020,AUS,Australia and New Zealand,DM,0.67,0.2,0.24,E
+2020,CNHK,China and Hong Kong,EM,16.97,5.09,6.14,E
+2020,KR,South Korea,EM,8.48,2.55,3.07,E
+2020,TW,Taiwan,EM,8.48,2.55,3.07,E
+2020,OTHASIA,"India, ASEAN and other Asia",EM,11.31,3.39,4.1,E
+2020,LATAM,Latin America,EM,4.75,1.43,1.72,P
+2021,US,United States,DM,25.68,8.19,10.27,P
+2021,UK,United Kingdom,DM,3.78,1.21,1.51,P
+2021,EZ,Eurozone,DM,6.8,2.17,2.72,P
+2021,OTHEU,"Other Europe, Middle East and Africa",DM,3.78,1.21,1.51,P
+2021,JP,Japan,DM,6.04,1.93,2.42,P
+2021,AUS,Australia and New Zealand,DM,0.93,0.3,0.37,E
+2021,CNHK,China and Hong Kong,EM,17.73,5.69,7.09,E
+2021,KR,South Korea,EM,8.86,2.84,3.55,E
+2021,TW,Taiwan,EM,8.86,2.84,3.55,E
+2021,OTHASIA,"India, ASEAN and other Asia",EM,11.82,3.79,4.73,E
+2021,LATAM,Latin America,EM,5.73,1.84,2.29,P
+2022,US,United States,DM,27.71,8.33,10.95,P
+2022,UK,United Kingdom,DM,3.0,0.9,1.18,P
+2022,EZ,Eurozone,DM,5.99,1.8,2.37,P
+2022,OTHEU,"Other Europe, Middle East and Africa",DM,3.75,1.13,1.48,P
+2022,JP,Japan,DM,5.24,1.58,2.07,P
+2022,AUS,Australia and New Zealand,DM,0.89,0.27,0.35,E
+2022,CNHK,China and Hong Kong,EM,17.15,5.14,6.77,E
+2022,KR,South Korea,EM,8.58,2.57,3.39,E
+2022,TW,Taiwan,EM,8.58,2.57,3.39,E
+2022,OTHASIA,"India, ASEAN and other Asia",EM,11.43,3.42,4.52,E
+2022,LATAM,Latin America,EM,7.68,2.3,3.03,P
+2023,US,United States,DM,26.08,7.83,10.72,P
+2023,UK,United Kingdom,DM,2.75,0.82,1.13,P
+2023,EZ,Eurozone,DM,6.18,1.85,2.54,P
+2023,OTHEU,"Other Europe, Middle East and Africa",DM,3.43,1.03,1.41,P
+2023,JP,Japan,DM,4.12,1.24,1.69,P
+2023,AUS,Australia and New Zealand,DM,0.75,0.23,0.31,E
+2023,CNHK,China and Hong Kong,EM,17.98,5.39,7.39,E
+2023,KR,South Korea,EM,8.99,2.7,3.69,E
+2023,TW,Taiwan,EM,8.99,2.7,3.69,E
+2023,OTHASIA,"India, ASEAN and other Asia",EM,11.98,3.59,4.93,E
+2023,LATAM,Latin America,EM,8.75,2.62,3.6,P
+2024,US,United States,DM,26.43,7.92,11.02,P
+2024,UK,United Kingdom,DM,3.39,1.01,1.41,P
+2024,EZ,Eurozone,DM,6.78,2.03,2.83,P
+2024,OTHEU,"Other Europe, Middle East and Africa",DM,3.39,1.01,1.41,P
+2024,JP,Japan,DM,2.71,0.81,1.13,P
+2024,AUS,Australia and New Zealand,DM,0.71,0.21,0.3,E
+2024,CNHK,China and Hong Kong,EM,17.82,5.35,7.43,E
+2024,KR,South Korea,EM,8.91,2.68,3.72,E
+2024,TW,Taiwan,EM,8.91,2.68,3.72,E
+2024,OTHASIA,"India, ASEAN and other Asia",EM,11.88,3.57,4.95,E
+2024,LATAM,Latin America,EM,9.07,2.73,3.78,P
+2025,US,United States,DM,27.92,,11.64,E
+2025,UK,United Kingdom,DM,3.14,,1.31,E
+2025,EZ,Eurozone,DM,6.28,,2.62,E
+2025,OTHEU,"Other Europe, Middle East and Africa",DM,3.14,,1.31,E
+2025,JP,Japan,DM,2.32,,0.97,E
+2025,AUS,Australia and New Zealand,DM,0.61,,0.25,E
+2025,CNHK,China and Hong Kong,EM,17.18,,7.16,E
+2025,KR,South Korea,EM,8.59,,3.58,E
+2025,TW,Taiwan,EM,8.59,,3.58,E
+2025,OTHASIA,"India, ASEAN and other Asia",EM,11.45,,4.77,E
+2025,LATAM,Latin America,EM,10.79,,4.5,E
+2026,US,United States,DM,29.25,,12.2,E
+2026,UK,United Kingdom,DM,2.89,,1.21,E
+2026,EZ,Eurozone,DM,5.78,,2.41,E
+2026,OTHEU,"Other Europe, Middle East and Africa",DM,2.89,,1.21,E
+2026,JP,Japan,DM,2.06,,0.86,E
+2026,AUS,Australia and New Zealand,DM,0.54,,0.22,E
+2026,CNHK,China and Hong Kong,EM,16.61,,6.92,E
+2026,KR,South Korea,EM,8.3,,3.46,E
+2026,TW,Taiwan,EM,8.3,,3.46,E
+2026,OTHASIA,"India, ASEAN and other Asia",EM,11.07,,4.62,E
+2026,LATAM,Latin America,EM,12.31,,5.13,E

@@ -1,0 +1,7 @@
+best_rule_by_excess,carry
+best_excess_pct_pa,0.303777918322659
+reality_check_p_excess,0.2692
+best_rule_by_sharpe,minvar
+best_sharpe_diff,0.05423909344873584
+reality_check_p_sharpe,0.1336
+bonferroni_factor,4

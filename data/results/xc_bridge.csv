@@ -1,0 +1,10 @@
+,value
+carry_pct_pa,0.0232
+spot_offset_pct_pa,0.7280
+cost_pct_pa,-0.3774
+sum_of_daily_components_pct_pa,0.4294
+balance_adjustment_pct_pa,0.0556
+compounding_across_days_pct_pa,-0.0909
+monthly_compounded_difference_pct_pa,0.3385
+local_x_fx_cross_term_pct_pa,0.0951
+residual_pct_pa,-0.0000

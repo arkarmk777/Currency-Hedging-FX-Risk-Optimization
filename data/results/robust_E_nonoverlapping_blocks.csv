@@ -1,0 +1,9 @@
+,block_1,block_2,block_3,positive_blocks
+100% hedged - unhedged (end-anchored),1.13,0.31,1.17,3/3
+100% hedged - unhedged (start-anchored),-0.4,0.9,1.35,2/3
+static 50% - unhedged (end-anchored),0.57,0.16,0.6,3/3
+static 50% - unhedged (start-anchored),-0.17,0.46,0.68,2/3
+carry - static 50% (end-anchored),0.24,0.35,0.92,3/3
+carry - static 50% (start-anchored),-0.21,0.27,0.49,2/3
+minvar - static 50% (end-anchored),0.4,0.11,0.53,3/3
+minvar - static 50% (start-anchored),-0.2,0.31,0.61,2/3

@@ -1,0 +1,5 @@
+policy,start,end,n_rolls,currencies,cagr_pct,ann_vol_pct,monthly_vol_ann_pct,max_drawdown_pct,worst_day_pct,es99_daily_pct,cost_pct_pa,carry_pct_pa,peak_notional_pct,peak_single_pct,peak_mtm_loss_pct,g3_up5_worst_pct,eur_up10_worst_pct,share_of_full_monthly_vol_cut_pct,share_of_full_daily_vol_cut_pct,fixed_EUR_notional_pct,fixed_JPY_notional_pct,fixed_GBP_notional_pct
+Unhedged,2018-01-01,2026-09-30,105,,4.8560,7.3803,9.2045,-22.2407,-4.8515,-1.8704,0.0000,0.0000,0.0000,0.0000,0.0000,1.3099,1.3725,0.0000,0.0000,,,
+"Full hedge, 14 currencies",2018-01-01,2026-09-30,105,EUR JPY GBP HKD TWD INR KRW BRL CHF CNY SGD SEK AUD MXN,5.8248,6.0542,7.2831,-16.0323,-4.4338,-1.6341,0.3723,0.4582,54.8402,15.7421,2.8905,0.0000,0.0000,100.0000,100.0000,,,
+"G3, notionals fixed on 2008-2017",2018-01-01,2026-09-30,105,EUR JPY GBP,6.2257,6.2999,7.3741,-16.5617,-4.4784,-1.7073,0.1808,0.8438,45.8160,24.5113,3.2559,-0.9809,-1.0786,95.2613,81.4693,24.5113,11.5431,9.7616
+"G3, rolling notionals",2018-01-01,2026-09-30,105,EUR JPY GBP,6.0305,6.3692,7.5723,-16.7782,-4.5232,-1.7164,0.1635,0.7739,43.8410,26.4578,2.9488,-0.7418,-1.0917,84.9489,76.2462,,,

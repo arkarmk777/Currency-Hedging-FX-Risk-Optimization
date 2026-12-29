@@ -1,0 +1,18 @@
+label,cagr_pct,gain_vs_unhedged_pp_pa,ann_vol_pct,sharpe_vs_tbill,max_drawdown_pct,worst_month_pct,note
+Unhedged,4.482,0.000,9.046,0.384,-37.157,-13.258,
+"50%, 1M, cost x0",4.982,0.501,8.204,0.471,-33.986,-11.889,
+"50%, 1M, cost x1",4.784,0.303,8.204,0.449,-34.104,-11.906,
+"50%, 1M, cost x2",4.587,0.105,8.203,0.426,-34.221,-11.924,
+"50%, 3M forwards, quarterly roll",4.901,0.419,8.191,0.462,-34.051,-11.933,3M outrights; BRL CIP premium compounded to 3M; spread charged 4x a year
+"50%, TWD premium from 3M forward / 3",4.786,0.305,8.204,0.449,-34.098,-11.905,check on the 1M point used in the base
+"50%, BRL carry zero",4.893,0.412,8.203,0.461,-34.046,-11.897,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS
+"50%, BRL carry -4% a year",4.842,0.360,8.204,0.455,-34.066,-11.900,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS
+"50%, BRL carry -12% a year",4.739,0.258,8.204,0.443,-34.107,-11.907,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS
+"100%, 1M, cost x0",5.456,0.974,7.590,0.560,-30.716,-10.519,
+"100%, 1M, cost x1",5.059,0.577,7.589,0.512,-30.963,-10.554,
+"100%, 1M, cost x2",4.663,0.181,7.589,0.463,-31.209,-10.590,
+"100%, 3M forwards, quarterly roll",5.291,0.809,7.568,0.542,-30.864,-10.609,3M outrights; BRL CIP premium compounded to 3M; spread charged 4x a year
+"100%, TWD premium from 3M forward / 3",5.063,0.582,7.589,0.512,-30.952,-10.551,check on the 1M point used in the base
+"100%, BRL carry zero",5.277,0.795,7.588,0.539,-30.842,-10.536,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS
+"100%, BRL carry -4% a year",5.174,0.693,7.588,0.526,-30.885,-10.542,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS
+"100%, BRL carry -12% a year",4.969,0.487,7.589,0.501,-30.971,-10.555,base uses CIP from lagged Selic and US bill rates; BRL has no forward on WRDS

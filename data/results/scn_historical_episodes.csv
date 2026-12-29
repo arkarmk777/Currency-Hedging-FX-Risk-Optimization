@@ -1,0 +1,8 @@
+episode,start,end,trading_days,foreign_basket_move_pct,currency_component_pp,local_component_pp,Unhedged,40% hedged,100% hedged,Static 50%,Carry,Trend,Minimum-variance,Carry + trend blend,"G3 forwards, rolling notionals",G3 at own exposure,effect_100_vs_unhedged_pp,best_policy
+Sep to Dec 2008: Lehman and the dollar rally,2008-09-01,2008-12-31,88,-4.308,-2.211,-16.747,-18.103,-17.156,-15.773,-16.922,-17.720,-15.358,-16.922,-16.545,-17.307,-17.307,2.330,Trend
+2010 Q2: euro-area debt crisis,2010-04-01,2010-06-30,65,-3.016,-1.433,-4.420,-5.783,-5.253,-4.467,-5.122,-5.380,-4.741,-4.354,-5.060,-3.598,-4.925,1.316,"G3 forwards, rolling notionals"
+2014 H2 to 2015 Q1: dollar surge,2014-07-01,2015-03-31,196,-14.216,-8.527,6.286,-2.384,0.733,5.567,1.525,1.778,4.266,5.105,3.016,7.291,3.641,7.951,"G3 forwards, rolling notionals"
+2017: dollar decline,2017-01-01,2017-12-31,260,7.878,4.284,11.699,17.239,15.209,12.206,14.705,13.816,13.993,12.228,13.906,13.250,14.401,-5.033,Unhedged
+2020 Feb-Mar: Covid crash,2020-02-20,2020-03-31,29,-0.619,-0.319,-11.388,-11.326,-11.153,-10.895,-11.110,-11.573,-10.845,-10.821,-11.209,-11.689,-11.621,0.431,Minimum-variance
+"2022 Jan-Oct: Fed hiking, dollar peak",2022-01-01,2022-10-31,216,-12.729,-7.003,-13.858,-19.036,-16.703,-13.107,-16.111,-13.789,-13.119,-13.244,-13.455,-13.072,-14.413,5.930,"G3 forwards, rolling notionals"
+2025: dollar decline,2025-01-01,2025-12-31,261,6.573,3.382,13.285,17.946,16.417,14.140,16.037,15.800,15.791,14.140,15.800,14.429,15.643,-3.806,Unhedged

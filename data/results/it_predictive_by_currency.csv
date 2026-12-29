@@ -1,0 +1,29 @@
+currency,signal,n,slope,nw_se,t,p,r2
+EUR,carry: hedge return on the premium,224,-0.85228,1.59436,-0.53456,0.59296,0.00130
+EUR,trend: hedge return on the trend distance,218,0.02719,0.03757,0.72366,0.46927,0.00262
+JPY,carry: hedge return on the premium,224,0.60033,1.03861,0.57802,0.56325,0.00104
+JPY,trend: hedge return on the trend distance,218,-0.00455,0.03706,-0.12290,0.90218,0.00008
+GBP,carry: hedge return on the premium,224,1.69847,1.43504,1.18357,0.23658,0.00393
+GBP,trend: hedge return on the trend distance,218,0.01456,0.05040,0.28893,0.77263,0.00083
+HKD,carry: hedge return on the premium,224,0.65429,0.22312,2.93247,0.00336,0.04018
+HKD,trend: hedge return on the trend distance,218,-0.00692,0.05797,-0.11932,0.90502,0.00011
+TWD,carry: hedge return on the premium,224,1.40696,0.69581,2.02204,0.04317,0.01230
+TWD,trend: hedge return on the trend distance,218,0.01414,0.03809,0.37126,0.71044,0.00069
+INR,carry: hedge return on the premium,224,0.69314,0.35187,1.96989,0.04885,0.00826
+INR,trend: hedge return on the trend distance,218,0.04536,0.04212,1.07680,0.28157,0.00626
+KRW,carry: hedge return on the premium,224,-0.66075,1.32394,-0.49908,0.61772,0.00165
+KRW,trend: hedge return on the trend distance,218,0.04975,0.06502,0.76515,0.44418,0.00678
+BRL,carry: hedge return on the premium,224,1.79774,1.34861,1.33303,0.18252,0.01049
+BRL,trend: hedge return on the trend distance,218,0.00200,0.02973,0.06721,0.94641,0.00002
+CHF,carry: hedge return on the premium,224,-0.09962,1.26884,-0.07851,0.93742,0.00002
+CHF,trend: hedge return on the trend distance,218,0.08676,0.05627,1.54176,0.12313,0.01868
+CNY,carry: hedge return on the premium,164,1.09683,0.42891,2.55727,0.01055,0.03453
+CNY,trend: hedge return on the trend distance,164,-0.04436,0.03699,-1.19937,0.23038,0.00936
+SGD,carry: hedge return on the premium,224,0.11792,0.95836,0.12305,0.90207,0.00004
+SGD,trend: hedge return on the trend distance,218,0.06793,0.04624,1.46895,0.14185,0.01336
+SEK,carry: hedge return on the premium,224,-0.10495,1.69256,-0.06201,0.95056,0.00002
+SEK,trend: hedge return on the trend distance,218,0.01677,0.04100,0.40888,0.68263,0.00103
+AUD,carry: hedge return on the premium,224,0.18677,1.40574,0.13286,0.89430,0.00008
+AUD,trend: hedge return on the trend distance,218,0.02049,0.04261,0.48092,0.63057,0.00150
+MXN,carry: hedge return on the premium,224,1.00764,1.64284,0.61335,0.53965,0.00196
+MXN,trend: hedge return on the trend distance,218,0.03716,0.04116,0.90272,0.36668,0.00449

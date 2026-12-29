@@ -1,0 +1,14 @@
+,value
+n_months,225.00000
+r2,0.66119
+F_all_beta_zero,29.27273
+F_p,0.00000
+wald_hac_chi2,597.25650
+wald_hac_p,0.00000
+monthly_var_unhedged_x1e4,9.06732
+monthly_var_full_hedge_x1e4,5.54381
+monthly_var_constrained_x1e4,5.54369
+monthly_var_unconstrained_x1e4,1.87829
+vol_cut_full_vs_unhedged_pct,21.80760
+vol_cut_constrained_vs_unhedged_pct,21.80840
+vol_cut_unconstrained_vs_unhedged_pct,54.48632

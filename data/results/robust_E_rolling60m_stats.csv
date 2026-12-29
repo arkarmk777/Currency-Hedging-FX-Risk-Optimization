@@ -1,0 +1,5 @@
+,mean_pp_pa,min,max,share_overlapping_windows_positive_pct
+100% hedged - unhedged,0.754,-1.891,1.923,83.735
+static 50% - unhedged,0.388,-0.929,0.966,84.337
+carry - static 50%,0.389,-0.208,0.921,95.181
+minvar - static 50%,0.316,-0.337,0.893,75.904
