@@ -1,0 +1,30 @@
+# Licensed WRDS / Datastream extracts: never commit (both spellings, because git is case-sensitive on Linux)
+data/wrds/
+Data/wrds/
+data/wrds
+Data/wrds
+*.parquet
+*.sas7bdat
+
+# Daily or price-level series that reproduce vendor data; run_all.py recreates them
+data/results/*_daily.csv
+data/results/basket_cell_indices_usd.csv
+data/results/basket_monthly.csv
+data/results/hedge_forward_premium_monthly.csv
+data/results/fp_panel_monthly.csv
+data/results/it_panel_monthly.csv
+data/results/it_aggregate_signals.csv
+data/results/dynamic_ratios.csv
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+
+# Local credentials and generated caches
+.env
+.env.*
+.pgpass
+*.log
+.ruff_cache/
